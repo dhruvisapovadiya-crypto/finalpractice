@@ -1,0 +1,17 @@
+<table>
+    <tr class="row1">
+        <td>ID</td>
+        <td>Name</td>
+        <td>Email</td>
+        <td>Department</td>
+    </tr>
+
+@for (employee of employees; track employee.id) {
+    <tr class="rows">
+        <td>{{employee.id}}</td>
+        <td>{{employee.name}}</td>
+        <td>{{employee.email}}</td>
+        <td>{{employee.department}}</td>
+    </tr>
+}
+</table>

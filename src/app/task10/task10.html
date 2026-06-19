@@ -1,0 +1,12 @@
+<h1>Filter Employee</h1>
+
+<input type="text" placeholder="Enter name here.." [(ngModel)]="searchText">
+<div class="card">
+    @for (employee of filterEmployee(); track employee.id) {
+    <h3>{{employee.name}}</h3>
+    <p>{{employee.department}}</p>
+    }
+</div>
+@if(filterEmployee().length===0){
+<p>No Employee Found</p>
+}

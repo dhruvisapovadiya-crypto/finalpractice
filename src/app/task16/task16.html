@@ -1,0 +1,23 @@
+<h1>Reactive Forms</h1>
+
+<form [formGroup]="form" (ngSubmit)="submit()">
+    <input type="text" placeholder="Name" formControlName="name">
+    @if (form.controls.name.invalid&&form.controls.name.touched) {
+        <p>Name is required</p>
+    }
+
+    <br><br>
+    <input type="email" placeholder="Email" formControlName="email">
+    @if (form.controls.email.invalid&&form.controls.email.touched) {
+        <p>Email is required</p>
+    }
+    <br><br>
+   <input type="password" placeholder="Password" formControlName="password">
+   @if (form.controls.password.invalid&&form.controls.password.touched) {
+        <p>Password is required</p>
+    }
+   <br><br>
+
+   <button type="submit">Submit</button>
+</form>
+

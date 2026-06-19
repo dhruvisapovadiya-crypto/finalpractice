@@ -1,0 +1,425 @@
+🟢 Task 1: Reactive Form (Basic - 10 Marks)
+🎯 Goal:
+
+Create a simple registration form using Reactive Forms.
+
+📌 Fields:
+Name
+Email
+Password
+📄 Requirements:
+
+✔ Use FormGroup
+✔ Use FormControl
+✔ Add validations:
+
+Name → required
+Email → required + email validation
+Password → min 6 characters
+💡 Output Example:
+Name: Dhruvi
+Email: dhruvi@gmail.com
+Password: ******
+🟡 Task 2: Show Validation Errors (10 Marks)
+🎯 Goal:
+
+Show error messages under input fields
+
+Example:
+Name is required
+Email is invalid
+Password must be at least 6 characters
+🔵 Task 3: Routing Setup (10 Marks)
+🎯 Goal:
+
+Create 3 pages:
+
+Home
+About
+Contact
+Requirements:
+
+✔ Use Angular Routing
+✔ Use routerLink
+✔ Use <router-outlet>
+
+🟣 Task 4: Navigation Menu (5 Marks)
+🎯 Goal:
+
+Create navbar
+
+Home | About | Contact
+🔴 Task 5: Service (Dependency Injection) (15 Marks)
+🎯 Goal:
+
+Create Employee Service
+
+Requirements:
+
+✔ Create service:
+
+ng generate service employee
+
+✔ Store employee data inside service
+✔ Access it in component
+
+🟠 Task 6: HTTP GET API (15 Marks)
+🎯 Goal:
+
+Fetch data from API
+
+https://jsonplaceholder.typicode.com/users
+Show:
+Name
+Email
+Phone
+⚫ Task 7: Search + Filter (10 Marks)
+🎯 Goal:
+
+Search users dynamically
+
+✔ Case insensitive search
+✔ Live filtering
+
+🟤 Task 8: Mini CRUD Project (30 Marks)
+🎯 Project: Employee Manager
+Features:
+
+✔ Add Employee
+✔ Edit Employee
+✔ Delete Employee
+✔ Search Employee
+✔ Reactive Forms
+✔ Routing
+✔ Service
+
+📊 FINAL MARK DISTRIBUTION
+Task	Marks
+Reactive Forms	10
+Validation	10
+Routing	10
+Navbar	5
+Service	15
+API Call	15
+Search	10
+Mini Project	30
+🚀 IMPORTANT ADVICE
+
+Now you are moving from:
+
+🟢 Beginner → 🟡 Intermediate → 🔥 Interview Ready
+👉 NEXT STEP (Tell me)
+
+Choose ONE:
+
+1️⃣ “Reactive Form start”
+
+👉 I will give step-by-step code + you will build
+
+2️⃣ “Routing start”
+
+👉 I will guide page creation
+
+3️⃣ “API project start”
+
+👉 Real interview practice
+
+Just reply:
+👉 
+Reactive Form start
+
+and we will begin your company-level Angular training 🚀
+
+
+
+
+
+
+-=========================================================================
+
+
+
+Angular 20 Coding Practice Roadmap (Basic → Advanced)
+
+Use this as a self-evaluation checklist. Total = 100 Marks
+
+Level 1: Beginner (20 Marks)
+Task 1: Hello Angular (2 Marks)
+
+Create a component that displays:
+
+Welcome to Angular 20
+Skills
+Component
+Interpolation
+Task 2: Property Binding (2 Marks)
+
+Create:
+
+<img>
+
+Bind image URL from TypeScript.
+
+Skills
+Property Binding
+Task 3: Event Binding (2 Marks)
+
+Create a button.
+
+When clicked:
+
+Button Clicked
+
+should display.
+
+Skills
+Event Binding
+Task 4: Two-Way Binding (2 Marks)
+
+Create an input field.
+
+Display entered text below.
+
+Skills
+ngModel
+FormsModule
+Task 5: Counter App (4 Marks)
+
+Buttons:
+
++
+-
+Reset
+
+Display current count.
+
+Skills
+Events
+Component State
+Task 6: ngIf Toggle (4 Marks)
+
+Create:
+
+Show / Hide
+
+button.
+
+Toggle paragraph visibility.
+
+Skills
+*ngIf
+Task 7: ngFor List (4 Marks)
+
+Display list of students.
+
+Skills
+Arrays
+*ngFor
+Level 2: Intermediate (30 Marks)
+Task 8: Employee Card (5 Marks)
+
+Display:
+
+Name
+Email
+Department
+Salary
+
+from object data.
+
+Task 9: Search Filter (5 Marks)
+
+Search employees by name.
+
+Skills
+Filtering
+Two-way binding
+Task 10: Dynamic Table (5 Marks)
+
+Display employee data in table format.
+
+Skills
+ngFor
+Table Rendering
+Task 11: Parent → Child Communication (5 Marks)
+
+Pass employee data from parent component to child component.
+
+Skills
+@Input()
+Task 12: Child → Parent Communication (5 Marks)
+
+Emit event from child component.
+
+Skills
+@Output()
+EventEmitter
+Task 13: Custom Pipe (5 Marks)
+
+Create pipe:
+
+Dhruvi
+
+Output:
+
+DHRUVI
+Skills
+Pipes
+Level 3: Routing & Services (20 Marks)
+Task 14: Multi Page App (5 Marks)
+
+Pages:
+
+Home
+About
+Contact
+
+Use Angular Routing.
+
+Task 15: Navbar Routing (5 Marks)
+
+Create navbar.
+
+Navigate between pages.
+
+Task 16: Employee Service (5 Marks)
+
+Create service.
+
+Store employee data inside service.
+
+Task 17: Dependency Injection (5 Marks)
+
+Inject service into component.
+
+Display data.
+
+Level 4: Forms (15 Marks)
+Task 18: Template Driven Form (5 Marks)
+
+Fields:
+
+Name
+Email
+Phone
+
+Validate:
+
+Required
+Task 19: Reactive Form (5 Marks)
+
+Validate:
+
+Required
+Email
+Min Length
+Task 20: Login Form (5 Marks)
+
+Validation:
+
+Email
+Password
+
+Show error messages.
+
+Level 5: API & RxJS (15 Marks)
+Task 21: Fetch Users API (5 Marks)
+
+Use:
+
+https://jsonplaceholder.typicode.com/users
+
+Display users.
+
+Skills
+HttpClient
+Task 22: Loading Spinner (3 Marks)
+
+Show loading until API response arrives.
+
+Task 23: Error Handling (3 Marks)
+
+Handle API failure.
+
+Skills
+catchError
+Task 24: Observable Subscription (4 Marks)
+
+Subscribe to observable.
+
+Display response data.
+
+Level 6: Advanced Angular 20 (Bonus 20 Marks)
+Task 25: Signals Counter (5 Marks)
+
+Use Angular Signals.
+
+Features:
+
+Increment
+Decrement
+Reset
+Task 26: Route Guard (5 Marks)
+
+Create login protection.
+
+Unauthenticated users should not access dashboard.
+
+Task 27: HTTP Interceptor (5 Marks)
+
+Add:
+
+Authorization Token
+
+to all API requests.
+
+Task 28: Lazy Loading (5 Marks)
+
+Lazy load:
+
+Admin Module
+Final Company-Level Project (50 Marks)
+Employee Management System
+Features
+Authentication
+Login
+Logout
+Dashboard
+Statistics Cards
+Employee
+Add
+Edit
+Delete
+Search
+Forms
+Reactive Forms
+API
+CRUD Operations
+Angular Features
+Routing
+Services
+DI
+Signals
+Guards
+Interceptors
+Marks Distribution
+Feature	Marks
+UI	10
+Routing	5
+Forms	10
+CRUD	10
+API	5
+Guards	5
+Interceptors	5
+
+Total: 50 Marks
+
+Interview Ready Score
+Score	Level
+0-30	Beginner
+31-60	Junior Angular Developer
+61-80	Good Fresher
+81-100	Interview Ready
+100+ Bonus	Strong Angular Developer
+
+Start from Task 1 and send me your code. I'll review it like a company interviewer and give marks, improvements, and an overall rating.

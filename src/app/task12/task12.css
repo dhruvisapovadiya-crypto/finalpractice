@@ -1,0 +1,17 @@
+form {
+    width: 550px;
+    border: 2px solid black;
+    margin: 20px auto;
+}
+
+input {
+    border: 2px solid gray;
+    border-radius: 10px;
+    margin: 20px;
+    width: 90%;
+    height: 40px;
+}
+
+button {
+    margin: 40px;
+}

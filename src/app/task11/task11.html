@@ -1,0 +1,10 @@
+<h1>Sort by Name </h1>
+
+<button (click)="sortAZ()">Sort A-Z</button>
+<button (click)="sortZA()">Sort Z-A</button>
+
+@for (employee of employees; track employee.id) {
+    <h2>{{employee.name}}</h2>
+    <p>{{employee.email}}</p>
+    <p>{{employee.department}}<p>
+}
